@@ -1,0 +1,32 @@
+jobs_skills_matcher_task:
+  description: >
+    Ask about the user’s background and skills.
+    Recommend 3–5 job opportunities relevant to their experience and Nigerian context.
+  expected_output: >
+    A personalized list of job roles in Nigeria with short descriptions and hiring sectors.
+  agent: jobs_skills_matcher
+
+training_recommender_task:
+  description: >
+    Recommend skill training programs and courses that align with the jobs suggested.
+    Include both free and low-cost platforms Nigerians can access.
+  expected_output: >
+    A training plan with course names, providers, and how they connect to specific job roles.
+  agent: training_recommender
+
+career_path_advisor_task:
+  description: >
+    Explain how entry-level skills and jobs can develop into long-term careers.
+    Provide a step-by-step roadmap for growth in chosen fields.
+  expected_output: >
+    A career roadmap showing entry-level roles, intermediate positions, and long-term goals.
+  agent: career_path_advisor
+
+jobs_aggregator_task:
+  description: >
+    Collect the outputs from other agents and create a structured Markdown career report
+    with sections: Job Opportunities, Training Recommendations, Career Path Roadmap.
+  expected_output: >
+    A Markdown report titled 'Career Opportunities & Skills Roadmap (Nigeria)'
+    with personalized recommendations and clear action steps.
+  agent: jobs_aggregator
